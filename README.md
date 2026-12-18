@@ -36,7 +36,11 @@ Your library is read from a copy on our server. You can disconnect in Shelfy at 
 
 ## Privacy
 
-We keep a copy of your books, lists, notes, reading sessions and stats on our server while you are connected. Claude reads the parts it needs when you ask, under the privacy rules of Anthropic. Tap Disconnect in Shelfy and we delete the copy. Privacy policy: https://www.shelfy-app.com/privacy. Terms: https://www.shelfy-app.com/terms. Help: https://www.shelfy-app.com/assistants
+We keep a copy of your books, lists, notes, reading sessions and stats on our server while you are connected. Claude reads the parts it needs when you ask, under the privacy rules of Anthropic. Tap Disconnect in Shelfy and we delete the copy.
+
+- Privacy policy: https://www.shelfy-app.com/privacy
+- Terms: https://www.shelfy-app.com/terms
+- Help: https://www.shelfy-app.com/assistants
 
 ## Help
 

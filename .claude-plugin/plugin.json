@@ -10,6 +10,10 @@
   },
   "homepage": "https://www.shelfy-app.com/assistants",
   "privacyPolicyUrl": "https://www.shelfy-app.com/privacy",
+  "termsOfServiceUrl": "https://www.shelfy-app.com/terms",
+  "documentationUrl": "https://www.shelfy-app.com/assistants",
+  "supportUrl": "https://www.shelfy-app.com/assistants",
+  "repository": "https://github.com/murahovsky/shelfy-claude-plugin",
   "license": "MIT",
   "icon": ".claude-plugin/icon.png",
   "keywords": [
