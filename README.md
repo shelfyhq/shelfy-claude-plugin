@@ -1,19 +1,21 @@
 # Shelfy
 
-Shelfy is a book tracker for iPhone with a bookshelf you arrange yourself. Connect it to ask about your own library in plain words.
+Shelfy is a book tracker for iPhone with a bookshelf you arrange yourself. This plugin brings it into the chat: a friend who knows books, and knows your shelf.
 
-What you can do:
-- Ask what you are reading, what is on your Want to Read list and which books you rated highest
-- See your reading streak, your time and pages for any day, and your progress toward your yearly goal
-- Find the notes you saved in a book
-- Get the main facts about any book: cover, pages, series, rating and description
-- Get book recommendations: popular books, picks by genre and award winners
-- Add a book to your library
-- Rearrange a shelf, for example by author or by color. You see a preview in Shelfy and approve it there
+**Find your next book**
+- Look up any book: cover, pages, series, rating and description, right in the chat
+- Get recommendations: what readers add most right now, the best in a genre, award winners
+- Works without Shelfy
 
-You can look up books and get recommendations without connecting. To use your own library you need Shelfy on your iPhone with an active subscription: open Settings, tap Assistants and get a code.
+**Your library, in plain words**
+- "What am I reading, and how far am I?"
+- "How much did I read this week?" Time, pages, your streak and yearly goal
+- "Show my notes on Piranesi." Your notes and highlights, word for word
+- "Which book from my Want to Read list should I start next?"
+- Add a book you just heard about
+- Rearrange a shelf by author, series or color. You see a preview in Shelfy and approve it there
 
-Your library is read from a copy on our server. You can disconnect in Shelfy at any time, and we delete the copy. A book you add and a shelf you rearrange change only your Shelfy library. Shelfy cannot delete books or change your notes from here.
+To connect your library, open Shelfy on your iPhone, go to Settings, tap Assistants and get a code. You can disconnect at any time.
 
 ## Try it
 
