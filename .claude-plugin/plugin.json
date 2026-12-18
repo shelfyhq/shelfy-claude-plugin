@@ -1,0 +1,19 @@
+{
+  "name": "shelfy",
+  "displayName": "Shelfy",
+  "version": "1.0.0",
+  "description": "Ask about your own Shelfy library: your books, reading stats and notes. Look up any book, add books and rearrange your shelves.",
+  "author": {
+    "name": "Shelfy",
+    "email": "hello@shelfy-app.com",
+    "url": "https://www.shelfy-app.com"
+  },
+  "homepage": "https://www.shelfy-app.com/assistants",
+  "license": "MIT",
+  "keywords": [
+    "books",
+    "reading",
+    "book-tracker",
+    "bookshelf"
+  ]
+}
