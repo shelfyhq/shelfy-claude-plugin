@@ -9,7 +9,9 @@
     "url": "https://www.shelfy-app.com"
   },
   "homepage": "https://www.shelfy-app.com/assistants",
+  "privacyPolicyUrl": "https://www.shelfy-app.com/privacy",
   "license": "MIT",
+  "icon": ".claude-plugin/icon.png",
   "keywords": [
     "books",
     "reading",
